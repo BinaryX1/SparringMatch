@@ -2,7 +2,9 @@
   "name": "sparringmatch",
   "version": "1.0.0",
   "private": true,
-  "workspaces": ["apps/*"],
+  "workspaces": [
+    "apps/*"
+  ],
   "description": "",
   "main": "index.js",
   "type": "commonjs",
@@ -22,5 +24,8 @@
   "bugs": {
     "url": "https://github.com/QuinnTPhillips/SparringMatch/issues"
   },
-  "homepage": "https://github.com/QuinnTPhillips/SparringMatch#readme"
+  "homepage": "https://github.com/QuinnTPhillips/SparringMatch#readme",
+  "dependencies": {
+    "mongoose": "^9.1.4"
+  }
 }
