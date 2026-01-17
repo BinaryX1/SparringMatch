@@ -1,0 +1,26 @@
+{
+  "name": "sparringmatch",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "description": "",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:api": "npm run dev --workspace api",
+    "build:api": "npm run build --workspace api",
+    "lint:api": "npm run lint --workspace api"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/QuinnTPhillips/SparringMatch.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/QuinnTPhillips/SparringMatch/issues"
+  },
+  "homepage": "https://github.com/QuinnTPhillips/SparringMatch#readme"
+}
